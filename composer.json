@@ -1,0 +1,23 @@
+{
+    "name": "mail-service/app",
+    "description": "Professional Mail Service Website for managing Gmail and Outlook accounts",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.8",
+        "google/apiclient": "^2.15",
+        "microsoft/microsoft-graph": "^2.0",
+        "vlucas/phpdotenv": "^5.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/helpers/functions.php"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

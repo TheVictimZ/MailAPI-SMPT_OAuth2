@@ -1,0 +1,14 @@
+{
+    "name": "mail-service",
+    "version": "1.0.0",
+    "description": "Mail Service Website",
+    "scripts": {
+        "dev": "npx tailwindcss -i ./resources/css/input.css -o ./public/assets/css/app.css --watch",
+        "build": "npx tailwindcss -i ./resources/css/input.css -o ./public/assets/css/app.css --minify"
+    },
+    "devDependencies": {
+        "tailwindcss": "^3.4.0",
+        "autoprefixer": "^10.4.0",
+        "postcss": "^8.4.0"
+    }
+}
